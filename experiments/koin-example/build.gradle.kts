@@ -20,7 +20,7 @@ dependencies {
 }
 
 kotlin {
-    jvmToolchain(24)
+    jvmToolchain(11)
 }
 
 tasks.withType<Test> {
