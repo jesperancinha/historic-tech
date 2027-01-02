@@ -35,13 +35,13 @@ dependencies {
 tasks.withType<KotlinCompile>().configureEach {
 	compilerOptions {
 		freeCompilerArgs.set(listOf("-Xjsr305=strict"))
-		jvmTarget.set(JVM_24)
+		jvmTarget.set(JVM_11)
 	}
 }
 
 
 kotlin {
-	jvmToolchain(24)
+	jvmToolchain(11)
 }
 
 tasks.withType<Test> {

@@ -32,7 +32,7 @@ tasks.test {
     useJUnitPlatform()
 }
 kotlin {
-    jvmToolchain(24)
+    jvmToolchain(11)
 }
 
 val gradleSysVersion = System.getenv("GRADLE_VERSION")
