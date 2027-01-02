@@ -1,2 +1,2 @@
 SHELL := /bin/bash
-GRADLE_VERSION ?= 9.2.1
+GRADLE_VERSION ?= 9.9.4
